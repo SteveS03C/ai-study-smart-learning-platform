@@ -1,0 +1,32 @@
+# Build output
+target/
+*.class
+*.war
+*.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+
+# Local config and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Runtime files
+uploads/
+runtime-upload/
+logs/
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
